@@ -516,22 +516,33 @@ Also, we if access our new dockerized app from our browser on port 8087, the res
 
 ## 🛠️ Author & Community  
 
-This project is crafted by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.  
-I’d love to hear your feedback! Feel free to share your thoughts.  
+---
 
-📧 **Connect with me:**
+## 👨‍💻 Connect With Me
 
-- **GitHub**: [@NotHarshhaa](https://github.com/NotHarshhaa)  
-- **Blog**: [ProDevOpsGuy](https://blog.prodevopsguytech.com)  
-- **Telegram Community**: [Join Here](https://t.me/prodevopsguy)  
-- **LinkedIn**: [Harshhaa Vardhan Reddy](https://www.linkedin.com/in/harshhaa-vardhan-reddy/)  
+\<p align="center">   \<img src="[https://github.com/sandeep3474.png](https://github.com/sandeep3474.png)" width="150" alt="Sandeep's GitHub Profile Picture"/> \</p>
+
+\<h2 align="center">Sandeep\</h2>
+
+\<p align="center">   \<a href="[https://github.com/sandeep3474](https://github.com/sandeep3474)">Visit My GitHub Profile\</a> \</p>
 
 ---
 
-## ⭐ Support the Project  
+**About This Project**
 
-If you found this helpful, consider **starring** ⭐ the repository and sharing it with your network! 🚀  
+This project demonstrates CI/CD automation using Jenkins, Docker, Maven, GitHub, and AWS EC2.
 
-### 📢 Stay Connected  
+⭐ Thanks for visiting my project!
 
-![Follow Me](https://imgur.com/2j7GSPs.png)  
+
+## 👨‍💻 Connect With Me
+
+<p align="center">
+  <img src="https://github.com/sandeep3474.png" width="150" alt="GitHub Profile Picture"/>
+</p>
+
+<h2 align="center">Sandeep</h2>
+
+<p align="center">
+  <a href="https://github.com/sandeep3474">Visit My GitHub Profile</a>
+</p>
